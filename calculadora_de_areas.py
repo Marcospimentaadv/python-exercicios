@@ -1,0 +1,28 @@
+print("Calcule a area de um retangulo")
+print(" ")
+base = input("Qual o tamanho da base do seu retangulo? ")
+altura = input("Qual o tamanho da altura do seu retangulo? ")
+area = float(base) * float(altura)
+print(" ")
+print(f"O seu retangulo possui area: {area} unidades de medida")
+print(" ")
+print(" ")
+
+print("Calcule a area de um quadrado")
+print(" ")
+base_ou_altura = input("Qual o tamanho da base ou da altura do seu quadrado? ")
+print(" ")
+area = float(base_ou_altura) ** 2
+print(" ")
+print(f"O seu quadrado possui area: {area} unidades de medida")
+print(" ")
+print(" ")
+
+print("Calcule a area de um circulo")
+print(" ")
+raio = input("Qual e o raio de um circulo? ")
+area = 3.141592 * float(raio) ** 2
+print(" ")
+print(f"A area do seu circulo e: {area} unidades de medida")
+print(" ")
+print(" ")
